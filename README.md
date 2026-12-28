@@ -1,6 +1,6 @@
 # dinethsilva.com
 
-Personal portfolio website of Dineth Silva, built with Next.js, React, and TypeScript. Features an interactive terminal-themed profile card and a dot-grid background, deployed on Cloudflare.
+Personal portfolio website of Dineth Silva, built with Next.js, React, and TypeScript.
 
 Live Site: https://dinethsilva.com
 
