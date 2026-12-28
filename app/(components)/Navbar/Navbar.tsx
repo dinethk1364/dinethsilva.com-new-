@@ -63,40 +63,31 @@ function Navbar() {
     localStorage.setItem("theme", theme);
   }, [theme]);
 
-  //get active section
+  // get active section + navbar scroll state
   useEffect(() => {
-    const sections = navItems
-      .map((item) => document.getElementById(item.id))
-      .filter(Boolean) as HTMLElement[];
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            setActiveSection(entry.target.id);
-          }
-        });
-      },
-      {
-        rootMargin: "-40% 0px -50% 0px",
-        threshold: 0,
-      },
-    );
-
-    sections.forEach((sec) => observer.observe(sec));
-
-    return () => observer.disconnect();
-  }, []);
-
-  // navbar scroll
-  useEffect(() => {
-    const handleScroll = () => {
+    const handleScrollUpdate = () => {
       setIsScrolled(window.scrollY > 30);
+
+      const scrollLine = window.innerHeight * 0.35; // screen එකේ උඩින් 35% ලකුණ
+      let current = "home";
+
+      for (const item of navItems) {
+        const el = document.getElementById(item.id);
+        if (!el) continue;
+
+        const rect = el.getBoundingClientRect();
+        if (rect.top <= scrollLine && rect.bottom > scrollLine) {
+          current = item.id;
+          break;
+        }
+      }
+
+      setActiveSection(current);
     };
 
-    handleScroll();
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
+    handleScrollUpdate();
+    window.addEventListener("scroll", handleScrollUpdate, { passive: true });
+    return () => window.removeEventListener("scroll", handleScrollUpdate);
   }, []);
 
   const toggleTheme = () => {

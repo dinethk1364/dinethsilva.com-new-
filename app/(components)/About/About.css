@@ -1,5 +1,212 @@
 .about-section {
-    background: gray;
-    height: 600px;
-    margin: 50px;
+    position: relative;
+}
+
+.about-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(calc(100% - 4rem), 1200px);
+    height: 1px;
+    background: var(--border-color);
+}
+
+.about-container {
+    gap: 36px;
+}
+
+/* ---------- Title ---------- */
+
+.about-title {
+    width: 100%;
+    margin-top: 20px;
+    text-align: center;
+    font-size: clamp(1.8rem, 3.2vw, 2.3rem);
+}
+
+.about-title-accent {
+    font-size: inherit;
+    font-weight: inherit;
+}
+
+/* ---------- Top Grid: Photo + Bio ---------- */
+
+.about-top-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 32px;
+    align-items: stretch;
+}
+
+.about-photo-card {
+    position: relative;
+    min-height: 290px;
+    border-radius: 16px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 12px 32px var(--box-shadow);
+    overflow: hidden;
+    transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.about-photo-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+}
+
+.about-photo-corner {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 0 28px 28px 0;
+    border-color: transparent var(--accent) transparent transparent;
+    z-index: 2;
+}
+
+.about-photo-placeholder {
+    font-family: var(--font-code);
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.about-bio-col {
+    gap: 14px;
+}
+
+.about-eyebrow {
+    gap: 10px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    letter-spacing: 0.02em;
+}
+
+.about-eyebrow-line {
+    width: 18px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--accent);
+}
+
+.about-bio-card {
+    width: 100%;
+    padding: 18px 22px;
+    border-radius: 12px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    transition: border-color 0.2s ease, background-color 0.25s ease;
+}
+
+.about-bio-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 45%, var(--border-color));
+}
+
+/* ---------- Blocks: Focus Areas & Key Strengths ---------- */
+
+.about-block {
+    width: 100%;
+    gap: 14px;
+}
+
+.about-label {
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--accent);
+}
+
+.about-focus-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.about-focus-card {
+    padding: 20px;
+    border-radius: 12px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    gap: 10px;
+    justify-content: flex-start;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.about-focus-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+}
+
+.about-focus-head {
+    gap: 10px;
+}
+
+.about-focus-head h4 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.about-focus-icon {
+    color: var(--accent);
+    flex-shrink: 0;
+}
+
+.about-focus-card p {
+    font-size: 0.86rem;
+    line-height: 1.55;
+}
+
+/* ---------- Key Strengths ---------- */
+
+.about-strengths-list {
+    width: 100%;
+    list-style: none;
+    gap: 10px;
+}
+
+.about-strength-item {
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.about-strength-icon {
+    color: var(--accent);
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+
+.about-strength-item p {
+    font-size: 0.9rem;
+    line-height: 1.55;
+}
+
+.about-strength-item strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 900px) {
+    .about-top-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-photo-card {
+        max-width: 300px;
+        width: 100%;
+        margin: 0 auto;
+        min-height: 260px;
+    }
+
+    .about-focus-grid {
+        grid-template-columns: 1fr;
+    }
 }
