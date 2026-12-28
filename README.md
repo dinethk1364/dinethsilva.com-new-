@@ -8,3 +8,4 @@ Live Site: https://dinethsilva.com
 
 - Website: https://dinethsilva.com
 - GitHub: https://github.com/dinethk1364
+- Email: contact@dinethsilva.com
