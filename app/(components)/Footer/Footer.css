@@ -1,0 +1,250 @@
+.footer-section {
+    position: relative;
+    padding-top: 3.5rem;
+    padding-bottom: 1.5rem;
+}
+
+.footer-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(calc(100% - 4rem), 1200px);
+    height: 1px;
+    background: var(--border-color);
+}
+
+.footer-container {
+    gap: 28px;
+}
+
+/* ---------- 3-Card Grid ---------- */
+
+.footer-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.footer-card {
+    padding: 26px;
+    border-radius: 14px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 10px 28px var(--box-shadow);
+    justify-content: flex-start;
+    transition: border-color 0.25s ease;
+}
+
+.footer-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 45%, var(--border-color));
+}
+
+/* ---------- Card 1: Brand ---------- */
+
+.footer-brand-card {
+    gap: 18px;
+}
+
+.footer-logo {
+    gap: 12px;
+    text-decoration: none;
+}
+
+.footer-logo-badge {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: var(--accent);
+    color: var(--bg-main);
+    font-weight: 800;
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+.footer-logo-text {
+    font-size: 1.05rem;
+    color: var(--text-secondary);
+}
+
+.footer-logo-text strong {
+    color: var(--text-primary);
+    font-weight: 700;
+}
+
+.footer-desc {
+    font-size: 0.88rem;
+    line-height: 1.55;
+    max-width: 280px;
+}
+
+.footer-socials {
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+.footer-social-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: var(--bg-main);
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.footer-social-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    transform: translateY(-2px);
+}
+
+/* ---------- Card 2: Get In Touch ---------- */
+
+.footer-contact-card {
+    gap: 18px;
+}
+
+.footer-heading {
+    gap: 10px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.footer-heading-bar {
+    width: 3px;
+    height: 18px;
+    border-radius: 2px;
+    background: var(--accent);
+}
+
+.footer-contact-list {
+    width: 100%;
+    gap: 12px;
+}
+
+.footer-contact-item {
+    gap: 12px;
+    font-size: 0.86rem;
+    color: var(--text-primary);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a.footer-contact-item:hover {
+    color: var(--accent);
+}
+
+.footer-contact-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 7px;
+    background: var(--accent);
+    color: var(--bg-main);
+    flex-shrink: 0;
+}
+
+.footer-cv-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 18px;
+    border-radius: 8px;
+    background: var(--bg-main);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    font-size: 0.82rem;
+    font-weight: 500;
+    text-decoration: none;
+    margin-top: 2px;
+    transition: border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.footer-cv-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    transform: translateY(-1px);
+}
+
+/* ---------- Card 3: Links ---------- */
+
+.footer-links-card {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    align-items: start;
+}
+
+.footer-link-col {
+    gap: 10px;
+    justify-content: flex-start;
+}
+
+.footer-col-title {
+    font-family: var(--font-code);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--accent);
+    margin-bottom: 4px;
+}
+
+.footer-link {
+    gap: 4px;
+    font-size: 0.84rem;
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: color 0.2s ease, transform 0.15s ease;
+}
+
+.footer-link:hover {
+    color: var(--accent);
+    transform: translateX(2px);
+}
+
+/* ---------- Bottom Bar ---------- */
+
+.footer-divider {
+    width: 100%;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--accent);
+    margin-top: 8px;
+}
+
+.footer-copy {
+    width: 100%;
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1024px) {
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-links-card {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 640px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-links-card {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px 16px;
+    }
+}
