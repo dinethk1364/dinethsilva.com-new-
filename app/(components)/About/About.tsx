@@ -50,7 +50,7 @@ export default function About() {
           <div className="flexCenter about-photo-card">
             <div className="about-photo-corner" aria-hidden="true" />
             <div className="about-photo-placeholder">
-              <span>Your Photo</span>
+              <span></span>
             </div>
           </div>
 

@@ -3,6 +3,7 @@ import { Inter, Capriola, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "./(components)/Navbar/Navbar";
 import MagneticEffect from "./(components)/MagneticEffect/MagneticEffect";
+import DotGridBg from "./(components)/DotGridBg/DotGridBg";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -35,6 +36,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body>
         <Navbar />
         <MagneticEffect />
+        <DotGridBg />
         {children}
       </body>
     </html>

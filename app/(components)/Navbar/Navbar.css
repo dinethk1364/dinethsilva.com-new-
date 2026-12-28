@@ -11,7 +11,6 @@
         width 0.3s ease,
         max-width 0.3s ease,
         top 0.3s ease,
-        margin 0.3s ease,
         border-radius 0.3s ease;
 }
 
@@ -40,16 +39,15 @@
     top: 0;
     width: 100%;
     max-width: 100%;
-    margin: 0 auto;
     border-radius: 0;
 }
 
 .navbar.scrolled::before {
-    border-top: none;
-    border-left: none;
-    border-right: none;
-    background-color: var(--bg-glas);
-    border-bottom: 1px solid var(--border-color);
+    background-color: var(--bg-glass);
+    border-top-color: transparent;
+    border-left-color: transparent;
+    border-right-color: transparent;
+    border-bottom-color: var(--border-color);
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
 }
 
