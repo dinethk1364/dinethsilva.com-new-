@@ -1,0 +1,33 @@
+[
+  {
+    "kind": "education",
+    "title": "Royal College Colombo",
+    "organization": "Secondary Education",
+    "period": "2016 – 2024",
+    "location": "Colombo, Sri Lanka",
+    "badge": "Education",
+    "points": ["Completed secondary education."]
+  },
+  {
+    "kind": "education",
+    "title": "BSc in Computer Science",
+    "organization": "University of Colombo School of Computing (UCSC)",
+    "period": "2026 – present",
+    "location": "Colombo, Sri Lanka",
+    "badge": "Education",
+    "points": ["Undergraduate at University of Colombo School of Computing."]
+  },
+  {
+    "kind": "experience",
+    "title": "Full-Stack Developer (Freelance / Projects)",
+    "organization": "Independent",
+    "period": "2025 – present",
+    "location": "Colombo, Sri Lanka",
+    "badge": "Self-Employed",
+    "points": [
+      "Designed and deployed responsive full-stack web applications using Next.js, React, and Node.js.",
+      "Configured custom domains, DNS, and automated deployments on Cloudflare Pages and Linux VPS environments."
+    ],
+    "tech": ["Next.js", "React", "TypeScript", "Node.js", "Cloudflare"]
+  }
+]

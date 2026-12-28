@@ -4,6 +4,7 @@ import Projects from "./(components)/Projects/Projects";
 import About from "./(components)/About/About";
 import Contact from "./(components)/Contact/Contact";
 import Skills from "./(components)/Skills/Skills";
+import Experience from "./(components)/Experience/Experience";
 
 function page() {
   return (
@@ -11,7 +12,7 @@ function page() {
       <Hero />
       <About />
       <Skills />
-      <Projects />
+      <Experience />
       <Contact />
     </div>
   );

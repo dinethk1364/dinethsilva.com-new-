@@ -1,5 +1,150 @@
 .contact-section {
-    background: gray;
-    height: 600px;
-    margin: 50px;
+    position: relative;
+}
+
+.contact-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(calc(100% - 4rem), 1200px);
+    height: 1px;
+    background: var(--border-color);
+}
+
+.contact-container {
+    max-width: 960px;
+    margin: 0 auto;
+    gap: 28px;
+}
+
+/* ---------- Header ---------- */
+
+.contact-header {
+    margin-top: 20px;
+    gap: 6px;
+}
+
+.contact-title {
+    font-size: clamp(1.8rem, 3.2vw, 2.3rem);
+}
+
+/* ---------- Grid ---------- */
+
+.contact-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 56px;
+    align-items: center;
+}
+
+/* ---------- Form ---------- */
+
+.contact-form {
+    width: 100%;
+    max-width: 480px;
+    gap: 18px;
+}
+
+.contact-field {
+    width: 100%;
+    gap: 6px;
+}
+
+.contact-label {
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+}
+
+.contact-input {
+    width: 100%;
+    padding: 11px 14px;
+    border-radius: 8px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    font-size: 0.92rem;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 20%, transparent);
+}
+
+.contact-textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.contact-submit-btn {
+    margin-top: 4px;
+    font-family: var(--font-code);
+    font-size: 0.85rem;
+}
+
+/* ---------- Right Links (Magnetic) ---------- */
+
+.contact-links {
+    gap: 18px;
+    padding-top: 0;
+}
+
+.contact-link {
+    display: inline-flex;
+    /* .magnetic එකේ inline-block override කරන්න */
+    align-items: center;
+    gap: 10px;
+    width: fit-content;
+    background: transparent;
+    border: none;
+    padding: 4px 0;
+    color: var(--text-primary);
+    font-family: var(--font-code);
+    font-size: 0.9rem;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.2s ease, transform 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.contact-link:hover {
+    color: var(--accent);
+}
+
+.contact-copy-btn {
+    text-align: left;
+}
+
+.contact-copy-hint {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+    transition: color 0.2s ease;
+}
+
+.contact-copy-hint.copied {
+    color: var(--accent);
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 820px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .contact-form {
+        max-width: 100%;
+    }
+
+    .contact-links {
+        padding-top: 0;
+    }
 }
