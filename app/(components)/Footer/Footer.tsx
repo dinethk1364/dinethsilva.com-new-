@@ -199,7 +199,7 @@ export default function Footer() {
         {/* Bottom Accent Divider & Copyright */}
         <div className="footer-divider" aria-hidden="true" />
         <p className="secondaryText footer-copy">
-          &copy; {year} Dineth Kaveeshwara De Silva. All rights reserved.Hello
+          &copy; {year} Dineth Kaveeshwara De Silva. All rights reserved.
         </p>
       </div>
     </footer>
