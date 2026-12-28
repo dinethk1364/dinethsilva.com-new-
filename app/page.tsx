@@ -8,8 +8,8 @@ function page() {
   return (
     <div>
       <Hero />
-      <Projects />
       <About />
+      <Projects />
       <Contact />
     </div>
   );

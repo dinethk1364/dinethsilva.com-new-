@@ -1550,8 +1550,16 @@ Shell: this terminal`,
           onPointerUp={endDrag}
           onPointerCancel={endDrag}
         >
-          <span className="terminal-title">~:zsh-Terminal</span>
-          <div className="win-controls">
+          <div className="win-btn">
+            <button
+              type="button"
+              className="win-btn win-close"
+              onClick={closeTerminal}
+              title="Close"
+              aria-label="Close terminal"
+            >
+              <span>&times;</span>
+            </button>
             <button
               type="button"
               className="win-btn win-min"
@@ -1559,7 +1567,7 @@ Shell: this terminal`,
               title="Minimize"
               aria-label="Minimize terminal"
             >
-              &#8211;
+              <span>&#8211;</span>
             </button>
             <button
               type="button"
@@ -1568,18 +1576,10 @@ Shell: this terminal`,
               title="Maximize"
               aria-label="Maximize terminal"
             >
-              &#9633;
-            </button>
-            <button
-              type="button"
-              className="win-btn win-close"
-              onClick={closeTerminal}
-              title="Close"
-              aria-label="Close terminal"
-            >
-              &times;
+              <span>+</span>
             </button>
           </div>
+          <span className="terminal-title">~:zsh-Terminal</span>
         </div>
 
         <div

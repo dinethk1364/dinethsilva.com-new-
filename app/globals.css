@@ -10,6 +10,13 @@
   --btn-text: #141414;
   --badge-bg: #163322;
   --badge-text: #4ade80;
+  --bg-glass: rgba(18, 18, 18, 0.72);
+  --box-shadow: rgba(75, 75, 75, 0.22);
+  --code-key: #7fd4ff;
+  --code-str: #a3e675;
+  --code-bool: var(--accent);
+  --code-sep: #6ea8fe;
+  --grid-line: rgba(255, 255, 255, 0.03);
 
 
   --font-body: var(--font-inter), sans-serif;
@@ -29,6 +36,13 @@
   --btn-text: #ffffff;
   --badge-bg: #dcfce7;
   --badge-text: #166534;
+  --bg-glass: rgba(245, 245, 244, 0.75);
+  --box-shadow: rgba(0, 0, 0, 0.22);
+  --code-key: #0550ae;
+  --code-str: #2b7a0b;
+  --code-bool: var(--accent);
+  --code-sep: #2563eb;
+  --grid-line: rgba(0, 0, 0, 0.05);
 }
 
 * {
@@ -182,4 +196,10 @@ section {
   .accentText {
     font-size: 1.2rem;
   }
+}
+
+.magnetic {
+  display: inline-block;
+  transition: transform 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  will-change: transform;
 }
