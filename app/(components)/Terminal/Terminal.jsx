@@ -10,6 +10,7 @@ import {
   useState,
 } from "react";
 import "./terminal.css";
+import data from "./terminalData.json";
 
 /* ==========================================================================
    Terminal.jsx — dinethsilva.com popup terminal as a React component.
@@ -37,7 +38,7 @@ import "./terminal.css";
    Imperative handle (ref): open(), close(), minimize(), dock(), run(command)
    ========================================================================== */
 
-/* ---------- content (edit these to change what the commands print) ---------- */
+/* ---------- content (edit terminalData.json to change what the commands print) ---------- */
 
 const DEFAULT_QUICK_COMMANDS = [
   "help",
@@ -1098,32 +1099,30 @@ const Terminal = forwardRef(function Terminal(
 
   const commands = {
     help: () => HELP_TEXT,
-    whoami: () =>
-      "visitor — but you're here to learn about Dineth, a Computer Science student.",
-    about: () =>
-      "First-year Computer Science undergraduate at the University of Colombo School of Computing (UCSC). Exploring Full-Stack Development, Linux environments, Cloud Engineering, and modern software workflows.",
+    whoami: () => data.whoami,
+    about: () => data.about,
     skills: () =>
-      "Languages: C, JavaScript, Python, HTML/CSS\nFrameworks & Libraries: React, Node Js, Spring Boot\nDevOps Tools, Databases, Cloud & Version Control, Linux Environments.",
+      `Languages: ${data.skills.languages.join(", ")}\nFrameworks & Libraries: ${data.skills.frameworks.join(", ")}\n${data.skills.other.join(", ")}.`,
     projects: () =>
-      '1. Web GNU Terminal\n2. PulseWave — Web Synthesizer\n3. E-commerce site\n4. DirectDrop — P2P File Tunnel\nType "goto projects" to see the full section.',
+      `${data.projects.map((p, i) => `${i + 1}. ${p}`).join("\n")}\nType "goto projects" to see the full section.`,
     experience: () =>
-      'BSc in Computer Science, University of Colombo School of Computing (2026 — present).\nType "goto experience" for the full timeline.',
+      `${data.experience}\nType "goto experience" for the full timeline.`,
     contact: () =>
-      'Email: contact@dinethsilva.com\nType "goto contact" to use the contact form.',
+      `Email: ${data.contact.email}\nType "goto contact" to use the contact form.`,
     cv: () =>
-      'CV requests: email contact@dinethsilva.com with the subject "CV request".',
+      `CV requests: email ${data.contact.email} with the subject "CV request".`,
     social: () =>
-      "GitHub: github.com/dinethk1364\nLinkedIn: linkedin.com/in/dineth-kaveeshwara-16a0a11b2",
-    blog: () => "No articles published yet — check back soon.",
+      `GitHub: ${data.social.github}\nLinkedIn: ${data.social.linkedin}`,
+    blog: () => data.articles,
     articles: () =>
-      'No articles published yet — check back soon.\nType "goto articles" to see the section.',
-    neofetch: () => `dinethsilva@web
+      `${data.articles}\nType "goto articles" to see the section.`,
+    neofetch: () => `${data.neofetch.host}
 -------------------------
-OS: DinethOS (student build)
-Languages: C, JavaScript, Python
-Currently: BSc Computer Science
-Uptime: still learning
-Shell: this terminal`,
+OS: ${data.neofetch.os}
+Languages: ${data.neofetch.languages}
+Currently: ${data.neofetch.currently}
+Uptime: ${data.neofetch.uptime}
+Shell: ${data.neofetch.shell}`,
 
     theme: () => `theme set to ${toggleTheme()}`,
 
@@ -1550,7 +1549,7 @@ Shell: this terminal`,
           onPointerUp={endDrag}
           onPointerCancel={endDrag}
         >
-          <div className="win-btn">
+          <div className="win-controls">
             <button
               type="button"
               className="win-btn win-close"

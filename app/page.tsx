@@ -6,17 +6,27 @@ import Contact from "./(components)/Contact/Contact";
 import Skills from "./(components)/Skills/Skills";
 import Experience from "./(components)/Experience/Experience";
 import Footer from "./(components)/Footer/Footer";
+import ScrollReveal from "./(components)/ScrollReveal/ScrollReveal";
 
 function page() {
   return (
     <div>
       <Hero />
-      <About />
-      <Skills />
-      <Experience />
-      <Contact />
-
-      <Footer />
+      <ScrollReveal>
+        <About />
+      </ScrollReveal>
+      <ScrollReveal>
+        <Skills />
+      </ScrollReveal>
+      <ScrollReveal>
+        <Experience />
+      </ScrollReveal>
+      <ScrollReveal>
+        <Contact />
+      </ScrollReveal>
+      <ScrollReveal>
+        <Footer />
+      </ScrollReveal>
     </div>
   );
 }

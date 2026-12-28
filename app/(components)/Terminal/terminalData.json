@@ -1,0 +1,37 @@
+{
+  "whoami": "visitor — but you're here to learn about Dineth, a Computer Science student.",
+  "about": "First-year Computer Science undergraduate at the University of Colombo School of Computing (UCSC). Exploring Full-Stack Development, Linux environments, Cloud Engineering, and modern software workflows.",
+  "skills": {
+    "languages": ["C", "JavaScript", "Python", "HTML/CSS", "Java"],
+    "frameworks": ["React", "Node Js", "Spring Boot"],
+    "other": [
+      "DevOps Tools",
+      "Databases",
+      "Cloud & Version Control",
+      "Linux Environments"
+    ]
+  },
+  "projects": [
+    "Web GNU Terminal",
+    "PulseWave — Web Synthesizer",
+    "E-commerce site",
+    "DirectDrop — P2P File Tunnel"
+  ],
+  "experience": "BSc in Computer Science, University of Colombo School of Computing (2026 — present).",
+  "contact": {
+    "email": "contact@dinethsilva.com"
+  },
+  "social": {
+    "github": "github.com/dinethk1364",
+    "linkedin": "linkedin.com/in/dineth-kaveeshwara-16a0a11b2"
+  },
+  "articles": "No articles published yet — check back soon.",
+  "neofetch": {
+    "host": "dinethsilva@web",
+    "os": "DinethOS (student build)",
+    "languages": "C, JavaScript, Python,Java",
+    "currently": "BSc Computer Science",
+    "uptime": "still learning",
+    "shell": "this terminal"
+  }
+}
