@@ -107,6 +107,13 @@ function Navbar() {
     setTheme((prev) => (prev === "dark" ? "light" : "dark"));
   };
 
+  const getHref = (id: string) => {
+    if (id === "home") return "/";
+    if (pathname !== "/" && id === "projects") return "/projects";
+    if (pathname !== "/" && id === "articles") return "/articles";
+    return `/#${id}`;
+  };
+
   const handleScroll = (e: React.MouseEvent<HTMLAnchorElement>, id: string) => {
     setMenuOpen(false);
 
@@ -119,7 +126,7 @@ function Navbar() {
         section.scrollIntoView({ behavior: "smooth" });
       }
     }
-    // අනිත් pages වල ඉන්නකොට preventDefault කරන්නේ නෑ — Link href එකෙන් /#id වලට navigate වෙනවා
+    // අනිත් pages වල ඉන්නකොට getHref(id) එකෙන් navigate වෙනවා
   };
 
   return (
@@ -138,7 +145,7 @@ function Navbar() {
               {navItems.map((item) => (
                 <li key={item.id}>
                   <Link
-                    href={item.id === "home" ? "/" : `/#${item.id}`}
+                    href={getHref(item.id)}
                     className={`nav-link magnetic ${
                       activeSection === item.id ? "active" : ""
                     }`}
