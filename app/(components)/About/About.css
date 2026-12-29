@@ -17,18 +17,36 @@
     gap: 36px;
 }
 
-/* ---------- Title ---------- */
+/* ---------- Header / Title ---------- */
 
-.about-title {
+.about-header {
     width: 100%;
     margin-top: 20px;
+    gap: 8px;
     text-align: center;
+}
+
+.about-section-eyebrow {
+    font-family: var(--font-code);
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: var(--accent);
+}
+
+.about-title {
+    margin: 0;
     font-size: clamp(1.8rem, 3.2vw, 2.3rem);
+    line-height: 1.15;
 }
 
 .about-title-accent {
     font-size: inherit;
     font-weight: inherit;
+}
+
+.about-subheading {
+    max-width: 540px;
 }
 
 /* ---------- Top Grid: Photo + Bio ---------- */
@@ -191,6 +209,7 @@
     color: var(--text-primary);
     font-weight: 600;
 }
+
 
 /* ---------- Responsive ---------- */
 

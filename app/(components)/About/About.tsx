@@ -41,9 +41,16 @@ export default function About() {
     <section id="about" className="about-section paddings">
       <div className="innerWidth flexColStart about-container">
         {/* Section Title */}
-        <h2 className="primaryText about-title">
-          About <span className="accentText about-title-accent">Me</span>
-        </h2>
+        <div className="flexColCenter about-header">
+          <span className="about-section-eyebrow">&lt;WHOAMI /&gt;</span>
+          <h2 className="primaryText about-title">
+            About <span className="accentText about-title-accent">Me</span>
+          </h2>
+          <p className="secondaryText about-subheading">
+            A quick look into my background, what I build, and the technologies
+            I enjoy working with.
+          </p>
+        </div>
 
         {/* Top: Photo + Bio Cards */}
         <div className="about-top-grid">

@@ -11,17 +11,17 @@ export default function ProjectsPage() {
 
   return (
     <>
-      <main className="projects-page">
-        <div className="innerWidth projects-page-container">
+      <main className="projects-page paddings">
+        <div className="innerWidth flexColCenter projects-page-container">
           <ScrollReveal>
-            <div className="projects-page-header">
-              <Link href="/#projects" className="projects-back-link">
+            <div className="flexColCenter projects-page-header">
+              <Link
+                href="/#projects"
+                className="flexStart magnetic projects-back-link"
+              >
                 <FiArrowLeft size={15} />
                 <span>Back to Home</span>
               </Link>
-              <span className="projects-page-eyebrow">
-                &lt;all-projects /&gt;
-              </span>
               <h1 className="primaryText projects-page-heading">
                 All Projects
               </h1>

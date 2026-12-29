@@ -21,7 +21,7 @@ export default function Experience() {
       <div className="innerWidth flexColStart experience-container">
         {/* Header */}
         <div className="flexColCenter experience-header">
-          <p className="experience-eyebrow">JOURNEY</p>
+          <p className="experience-eyebrow">&lt;JOURNEY /&gt;</p>
           <h2 className="primaryText experience-title">Experience</h2>
           <p className="secondaryText experience-subtitle">
             Academic background, hands-on roles, and engineering milestones

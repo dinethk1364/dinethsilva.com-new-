@@ -97,7 +97,7 @@ export default function Projects() {
       <div className="innerWidth projects-container">
         <ScrollReveal>
           <div className="projects-header">
-            <span className="projects-eyebrow">&lt;projects /&gt;</span>
+            <span className="projects-eyebrow">&lt;PROJECTS /&gt;</span>
             <h2 className="primaryText projects-heading">Featured Projects</h2>
             <p className="secondaryText projects-subheading">
               A selection of things I&apos;ve built while exploring full-stack

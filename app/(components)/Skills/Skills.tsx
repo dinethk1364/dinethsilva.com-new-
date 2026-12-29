@@ -115,7 +115,7 @@ export default function Skills() {
       <div className="innerWidth flexColCenter skills-container">
         {/* Header */}
         <div className="flexColCenter skills-header">
-          <p className="skills-eyebrow">TECH STACK</p>
+          <p className="skills-eyebrow">&lt;TECHSTACK /&gt;</p>
           <h2 className="primaryText skills-title">
             My Technical{" "}
             <span className="accentText skills-title-accent">Skills</span>
