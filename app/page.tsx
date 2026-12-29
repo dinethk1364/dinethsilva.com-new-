@@ -19,6 +19,9 @@ function page() {
         <Skills />
       </ScrollReveal>
       <ScrollReveal>
+        <Projects />
+      </ScrollReveal>
+      <ScrollReveal>
         <Experience />
       </ScrollReveal>
       <ScrollReveal>

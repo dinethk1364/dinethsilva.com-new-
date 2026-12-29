@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import "./Navbar.css";
 import Terminal from "../Terminal/Terminal";
 
@@ -22,6 +23,7 @@ const navItems = [
 ];
 
 function Navbar() {
+  const pathname = usePathname();
   const [activeSection, setActiveSection] = useState("home");
   const [theme, setTheme] = useState<"dark" | "light">("dark");
   const [menuOpen, setMenuOpen] = useState(false);
@@ -50,7 +52,7 @@ function Navbar() {
     };
   }, [menuOpen]);
 
-  //load saved theme
+  // load saved theme
   useEffect(() => {
     const saved = localStorage.getItem("theme");
     if (saved === "light" || saved === "dark") {
@@ -67,6 +69,17 @@ function Navbar() {
   useEffect(() => {
     const handleScrollUpdate = () => {
       setIsScrolled(window.scrollY > 30);
+
+      if (pathname !== "/") {
+        if (pathname.startsWith("/projects")) {
+          setActiveSection("projects");
+        } else if (pathname.startsWith("/articles")) {
+          setActiveSection("articles");
+        } else {
+          setActiveSection("");
+        }
+        return;
+      }
 
       const scrollLine = window.innerHeight * 0.35; // screen එකේ උඩින් 35% ලකුණ
       let current = "home";
@@ -88,20 +101,25 @@ function Navbar() {
     handleScrollUpdate();
     window.addEventListener("scroll", handleScrollUpdate, { passive: true });
     return () => window.removeEventListener("scroll", handleScrollUpdate);
-  }, []);
+  }, [pathname]);
 
   const toggleTheme = () => {
     setTheme((prev) => (prev === "dark" ? "light" : "dark"));
   };
 
   const handleScroll = (e: React.MouseEvent<HTMLAnchorElement>, id: string) => {
-    e.preventDefault();
-    setActiveSection(id);
     setMenuOpen(false);
-    const section = document.getElementById(id);
-    if (section) {
-      section.scrollIntoView({ behavior: "smooth" });
+
+    // Home page එකේ ඉන්නකොට විතරක් smooth scroll කරන්න
+    if (pathname === "/") {
+      e.preventDefault();
+      setActiveSection(id);
+      const section = document.getElementById(id);
+      if (section) {
+        section.scrollIntoView({ behavior: "smooth" });
+      }
     }
+    // අනිත් pages වල ඉන්නකොට preventDefault කරන්නේ නෑ — Link href එකෙන් /#id වලට navigate වෙනවා
   };
 
   return (
@@ -120,7 +138,7 @@ function Navbar() {
               {navItems.map((item) => (
                 <li key={item.id}>
                   <Link
-                    href={`#${item.id}`}
+                    href={item.id === "home" ? "/" : `/#${item.id}`}
                     className={`nav-link magnetic ${
                       activeSection === item.id ? "active" : ""
                     }`}
@@ -131,7 +149,7 @@ function Navbar() {
                 </li>
               ))}
 
-              {/* Mobile Terminal Button*/}
+              {/* Mobile Terminal Button */}
               <li className="mobile-term-item">
                 <button
                   type="button"

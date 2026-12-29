@@ -1,0 +1,67 @@
+[
+  {
+    "id": "web-gnu-terminal",
+    "title": "Web GNU Terminal",
+    "description": "An interactive floating terminal built with React, featuring a virtual filesystem, vim-style editor, mini C interpreter, and Pyodide Python REPL.",
+    "longDescription": "An interactive browser-based floating terminal built with React to bring a real Linux-like command-line experience to the web. It includes a persistent virtual filesystem, a vim-style text editor, a custom mini C interpreter, and an in-browser Python REPL powered by Pyodide.",
+    "features": [
+      "Virtual filesystem supporting mkdir, touch, ls, cd, cat, and rm",
+      "Built-in vim-style editor with insert and command modes",
+      "In-browser Python execution via Pyodide",
+      "Custom mini C interpreter for quick code testing"
+    ],
+    "image": "",
+    "tags": ["React", "JavaScript", "Pyodide", "CSS"],
+    "github": "https://github.com/dinethk1364",
+    "demo": "https://dinethsilva.com",
+    "featured": true
+  },
+  {
+    "id": "pulsewave",
+    "title": "PulseWave — Web Synthesizer",
+    "description": "A browser-based synthesizer built with the Web Audio API for real-time sound synthesis and experimentation.",
+    "longDescription": "PulseWave is a real-time audio synthesizer running directly in the browser using the Web Audio API. Users can experiment with waveforms, oscillators, and audio modulation without installing any external software.",
+    "features": [
+      "Multiple oscillator waveforms with real-time pitch control",
+      "Interactive keyboard layout for live playback",
+      "Zero external audio libraries — pure Web Audio API"
+    ],
+    "image": "",
+    "tags": ["JavaScript", "Web Audio API", "CSS"],
+    "github": "https://github.com/dinethk1364",
+    "demo": "",
+    "featured": true
+  },
+  {
+    "id": "directdrop",
+    "title": "DirectDrop — P2P File Tunnel",
+    "description": "Peer-to-peer file sharing tunnel for fast, direct browser-to-browser transfers without intermediary storage.",
+    "longDescription": "DirectDrop enables direct browser-to-browser file transfers using WebRTC data channels. Files are streamed directly between peers without being uploaded to or stored on a central server.",
+    "features": [
+      "Direct peer-to-peer file streaming via WebRTC",
+      "No intermediary cloud storage required",
+      "Simple room/link based pairing workflow"
+    ],
+    "image": "",
+    "tags": ["WebRTC", "Networking", "JavaScript"],
+    "github": "https://github.com/dinethk1364",
+    "demo": "",
+    "featured": true
+  },
+  {
+    "id": "ecommerce-site",
+    "title": "E-commerce Site",
+    "description": "A full-stack e-commerce web application with product browsing, cart management, and responsive UI.",
+    "longDescription": "A full-stack e-commerce platform built with Next.js and Node.js, featuring product catalog browsing, shopping cart state management, and a responsive layout across desktop and mobile devices.",
+    "features": [
+      "Responsive product listing and detail views",
+      "Cart management with quantity and total calculation",
+      "REST API backend connected to MongoDB"
+    ],
+    "image": "",
+    "tags": ["Next.js", "Node.js", "MongoDB"],
+    "github": "https://github.com/dinethk1364",
+    "demo": "",
+    "featured": false
+  }
+]
