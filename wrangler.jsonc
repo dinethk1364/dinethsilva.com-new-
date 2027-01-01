@@ -1,7 +1,8 @@
 {
   "name": "dinethsilva-com-new",
-  "compatibility_date": "2026-12-28",
+  "compatibility_date": "2027-01-01",
   "assets": {
-    "directory": "./out"
-  }
+    "directory": "./out",
+    "not_found_handling": "404-page",
+  },
 }

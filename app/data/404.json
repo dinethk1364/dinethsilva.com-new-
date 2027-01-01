@@ -1,7 +1,7 @@
 [
   {
     "title": "Well, this is awkward.",
-    "desc": "I looked everywhere — even under node_modules. Nothing here."
+    "desc": "I looked everywhere, even under node_modules. Nothing here."
   },
   {
     "title": "It works on my machine.",
