@@ -1,0 +1,50 @@
+.article-share {
+    margin-top: 2.5rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--border-color);
+    gap: 1rem;
+}
+
+.article-share-header {
+    gap: 0.5rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.article-share-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+}
+
+.share-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.55rem 0.95rem;
+    border-radius: 999px;
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    color: var(--text-primary);
+    background: var(--bg-main);
+    border: 1px solid var(--border-color);
+    transition: transform 0.2s ease, border-color 0.2s ease,
+        background-color 0.2s ease, color 0.2s ease;
+}
+
+.share-btn:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+    background: var(--badge-bg);
+    color: var(--badge-text);
+}
+
+.share-btn.is-copied {
+    border-color: var(--accent);
+    background: var(--badge-bg);
+    color: var(--badge-text);
+}

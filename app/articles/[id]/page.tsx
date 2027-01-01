@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -13,6 +14,7 @@ import type { ArticleItem } from "../../(components)/Articles/Articles";
 import Footer from "../../(components)/Footer/Footer";
 import articlesData from "../../data/articles.json";
 import "./ArticleDetails.css";
+import ArticleShare from "../../(components)/ArticleShare/ArticleShare";
 
 interface PageProps {
   params: Promise<{ id: string }>;
@@ -31,6 +33,40 @@ export function generateStaticParams() {
   return (articlesData as ArticleItem[]).map((article) => ({
     id: article.id,
   }));
+}
+
+export async function generateMetadata({
+  params,
+}: PageProps): Promise<Metadata> {
+  const { id } = await params;
+  const article = (articlesData as ArticleItem[]).find((a) => a.id === id);
+
+  if (!article) {
+    return {
+      title: "404 - Page Not Found",
+      description: "The article you are looking for does not exist.",
+    };
+  }
+
+  return {
+    title: article.title,
+    description: article.excerpt,
+    openGraph: {
+      title: article.title,
+      description: article.excerpt,
+      type: "article",
+      url: `/articles/${article.id}/`,
+      ...(article.image
+        ? { images: [{ url: article.image, alt: article.title }] }
+        : {}),
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: article.title,
+      description: article.excerpt,
+      ...(article.image ? { images: [article.image] } : {}),
+    },
+  };
 }
 
 export default async function ArticleDetailPage({ params }: PageProps) {
@@ -112,6 +148,10 @@ export default async function ArticleDetailPage({ params }: PageProps) {
                 </div>
               )}
             </section>
+            <ArticleShare
+              title={article.title}
+              url={`https://dinethsilva.com/articles/${article.id}/`}
+            />
           </article>
         </div>
       </main>

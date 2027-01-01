@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "./(components)/Navbar/Navbar";
 import MagneticEffect from "./(components)/MagneticEffect/MagneticEffect";
 import DotGridBg from "./(components)/DotGridBg/DotGridBg";
+import ScrollToTop from "./(components)/ScrollToTop/ScrollToTop";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -68,6 +69,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${inter.variable} ${capriola.variable} ${jetbrainsMono.variable}`}
     >
       <body>
+        <ScrollToTop />
         <Navbar />
         <MagneticEffect />
         <DotGridBg />

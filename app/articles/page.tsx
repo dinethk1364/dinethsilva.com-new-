@@ -23,10 +23,7 @@ export default function ArticlesPage() {
         <div className="innerWidth flexColCenter articles-page-container">
           <ScrollReveal>
             <div className="flexColCenter articles-page-header">
-              <Link
-                href="/#articles"
-                className="flexStart magnetic articles-back-link"
-              >
+              <Link href="/#articles" className="flexStart articles-back-link">
                 <FiArrowLeft size={15} />
                 <span>Back to Home</span>
               </Link>

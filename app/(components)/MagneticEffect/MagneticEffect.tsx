@@ -1,8 +1,11 @@
 "use client";
 
 import { useEffect } from "react";
+import { usePathname } from "next/navigation";
 
 export default function MagneticEffect() {
+  const pathname = usePathname();
+
   useEffect(() => {
     const fine = window.matchMedia("(pointer: fine)").matches;
     const reducedMotion = window.matchMedia(
@@ -37,7 +40,7 @@ export default function MagneticEffect() {
     });
 
     return () => cleanups.forEach((fn) => fn());
-  }, []);
+  }, [pathname]);
 
   return null;
 }

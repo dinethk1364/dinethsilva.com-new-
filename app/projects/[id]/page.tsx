@@ -1,4 +1,6 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import {
   FiArrowLeft,
@@ -12,8 +14,6 @@ import Footer from "../../(components)/Footer/Footer";
 import projectsData from "../../data/projects.json";
 import "./ProjectDetails.css";
 
-import Image from "next/image";
-
 interface PageProps {
   params: Promise<{ id: string }>;
 }
@@ -22,6 +22,40 @@ export function generateStaticParams() {
   return (projectsData as ProjectItem[]).map((project) => ({
     id: project.id,
   }));
+}
+
+export async function generateMetadata({
+  params,
+}: PageProps): Promise<Metadata> {
+  const { id } = await params;
+  const project = (projectsData as ProjectItem[]).find((p) => p.id === id);
+
+  if (!project) {
+    return {
+      title: "404 - Page Not Found",
+      description: "The project you are looking for does not exist.",
+    };
+  }
+
+  return {
+    title: project.title,
+    description: project.description,
+    openGraph: {
+      title: project.title,
+      description: project.description,
+      type: "website",
+      url: `/projects/${project.id}/`,
+      ...(project.image
+        ? { images: [{ url: project.image, alt: project.title }] }
+        : {}),
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: project.title,
+      description: project.description,
+      ...(project.image ? { images: [project.image] } : {}),
+    },
+  };
 }
 
 export default async function ProjectDetailPage({ params }: PageProps) {

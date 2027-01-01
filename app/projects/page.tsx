@@ -23,10 +23,7 @@ export default function ProjectsPage() {
         <div className="innerWidth flexColCenter projects-page-container">
           <ScrollReveal>
             <div className="flexColCenter projects-page-header">
-              <Link
-                href="/#projects"
-                className="flexStart magnetic projects-back-link"
-              >
+              <Link href="/#projects" className="flexStart projects-back-link">
                 <FiArrowLeft size={15} />
                 <span>Back to Home</span>
               </Link>
