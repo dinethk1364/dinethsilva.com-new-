@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import {
   FiGithub,
   FiExternalLink,
@@ -27,9 +28,11 @@ export function ProjectCard({ project }: { project: ProjectItem }) {
     <article className="project-card">
       <div className="project-media">
         {project.image ? (
-          <img
+          <Image
             src={project.image}
             alt={project.title}
+            fill
+            sizes="(max-width: 820px) 100vw, (max-width: 1024px) 50vw, 33vw"
             className="project-image"
           />
         ) : (

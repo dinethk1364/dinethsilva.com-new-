@@ -79,6 +79,7 @@
 /* ---------- Project Image / Placeholder ---------- */
 
 .project-media {
+    position: relative;
     width: 100%;
     aspect-ratio: 16 / 9;
     border-radius: 10px;

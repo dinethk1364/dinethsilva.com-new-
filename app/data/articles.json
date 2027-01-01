@@ -1,0 +1,102 @@
+[
+  {
+    "id": "understanding-jira-project-management",
+    "title": "Understanding Jira: How Modern Software Teams Manage Projects",
+    "excerpt": "Explore how Jira helps software development teams organize tasks, manage Agile workflows, track progress, and collaborate effectively.",
+    "date": "Jan 2027",
+    "readTime": "5 min read",
+    "image": "/images/articles/jira-project-management.jpeg",
+    "tags": ["Jira", "Project Management", "Agile", "Software Engineering"],
+    "featured": true,
+    "content": [
+      "## Introduction",
+      "Managing a software development project involves more than just writing code. Teams need to organize tasks, assign responsibilities, track progress, and communicate effectively. As projects become larger, managing these activities manually can become difficult.",
+      "Jira, developed by Atlassian, is a project management and issue-tracking tool that helps software development teams plan, organize, and manage their work efficiently.",
+      "## What Is Jira?",
+      "Jira provides a centralized platform where teams can create tasks, report bugs, assign work, and monitor project progress. It supports different project management approaches, including Agile methodologies such as Scrum and Kanban.",
+      "By keeping project-related information in one place, Jira helps teams maintain transparency and coordinate their work more effectively.",
+      "## Understanding Jira Issues",
+      "In Jira, individual pieces of work are represented as **issues**. Different issue types help teams organize their development activities.",
+      "- **Epic:** A large body of work that can be divided into smaller tasks and stories.",
+      "- **Story:** A feature or requirement described from the user's perspective.",
+      "- **Task:** A specific activity that needs to be completed.",
+      "- **Bug:** A problem or defect that needs to be fixed.",
+      "- **Sub-task:** A smaller activity created under another issue.",
+      "For example, when developing an e-commerce application, a team might create an Epic called \"User Authentication\" containing stories for registration and login.",
+      "## Scrum and Kanban Boards",
+      "Jira provides visual boards to help teams organize and track their work.",
+      "**Scrum Boards** are designed for teams that work in fixed-length development cycles called sprints. During sprint planning, teams select tasks from the backlog and decide what they aim to complete during the sprint.",
+      "**Kanban Boards** focus on visualizing the continuous flow of work. A typical Kanban board contains columns such as To Do, In Progress, In Review, and Done. Team members move tasks between these columns as work progresses.",
+      "Both approaches help teams understand their workload and monitor development activities.",
+      "## Workflows and Sprint Management",
+      "A workflow defines the stages an issue goes through during development. For example:",
+      "**To Do → In Progress → Code Review → Testing → Done**",
+      "Jira allows teams to customize workflows according to their development processes.",
+      "In Scrum projects, teams also use backlogs to organize upcoming work. During sprint planning, selected items are moved into a sprint, allowing the team to focus on specific goals within a defined period.",
+      "## Team Collaboration and Progress Tracking",
+      "Effective communication is essential for successful software development. Jira supports collaboration through features such as task assignments, comments, priorities, file attachments, and project dashboards.",
+      "Team members can see who is responsible for each task, follow updates, and identify potential delays. Reports also help teams understand sprint performance and monitor overall project progress.",
+      "## Conclusion",
+      "Jira is more than just a task-tracking application. It provides a structured environment for managing software development projects, organizing responsibilities, and tracking progress.",
+      "By combining issue tracking, Agile boards, workflows, and collaboration features, Jira helps development teams work together more efficiently.",
+      "Understanding tools like Jira is valuable for software developers because building successful applications requires not only programming skills but also effective planning and teamwork."
+    ]
+  },
+
+  {
+    "id": "understanding-git-and-github",
+    "title": "Understanding Git and GitHub: A Developer's Guide to Version Control",
+    "excerpt": "Learn how Git tracks code changes and how GitHub helps developers manage repositories, collaborate, and contribute to software projects.",
+    "date": "Jan 2027",
+    "readTime": "5 min read",
+    "image": "/images/articles/git-version-control-guide.png",
+    "tags": ["Git", "GitHub", "Version Control", "Software Development"],
+    "featured": true,
+    "content": [
+      "## Introduction",
+      "Software development involves continuously writing, modifying, and improving code. As projects grow, keeping track of changes and managing different versions of code can become challenging, especially when multiple developers work on the same project.",
+      "This is where version control systems become useful. Git and GitHub are two widely used tools that help developers manage code changes, maintain project history, and collaborate effectively.",
+
+      "## What Is Git?",
+      "Git is a distributed version control system that tracks changes made to files throughout a project. It allows developers to save different versions of their code, return to previous versions, and work on separate features without affecting the main codebase.",
+      "Unlike traditional file backups, Git maintains a history of changes, including information about what was modified and when those changes were recorded.",
+      "Git works locally on a developer's computer, allowing them to manage version history even without an internet connection.",
+
+      "## What Is GitHub?",
+      "GitHub is a cloud-based platform that hosts Git repositories. It provides additional tools that make it easier for developers to store code online, share projects, and collaborate with others.",
+      "Developers can upload their local Git repositories to GitHub, allowing other team members to access the code and contribute to the project.",
+      "GitHub also provides features such as pull requests, code reviews, issue tracking, and project management tools.",
+
+      "## Git vs GitHub",
+      "Although Git and GitHub are closely related, they serve different purposes.",
+      "- **Git:** A version control system used to track changes and manage project history.",
+      "- **GitHub:** An online platform used to host Git repositories and support collaboration.",
+      "In simple terms, Git manages the version history of a project, while GitHub provides a platform to share and collaborate on that project.",
+
+      "## Essential Git Commands",
+      "Git provides several commands that developers commonly use when working with repositories.",
+      "- **git init:** Initializes a new Git repository in a project directory.",
+      "- **git add:** Adds changes to the staging area before committing.",
+      "- **git commit:** Saves staged changes as a new commit in the repository history.",
+      "- **git status:** Displays the current state of the working directory and staging area.",
+      "- **git push:** Uploads local commits to a remote repository.",
+      "- **git pull:** Fetches and integrates changes from a remote repository.",
+      "- **git clone:** Creates a local copy of an existing remote repository.",
+      "These commands form the foundation of many everyday Git workflows.",
+
+      "## Understanding Branches and Merging",
+      "Branches allow developers to work on different features or bug fixes independently without directly modifying the main codebase.",
+      "For example, a developer working on a login feature can create a separate branch called **feature/login**. They can make changes and test the feature without affecting the main branch.",
+      "Once the work is complete, the branch can be merged into the main branch. This allows multiple developers to work on different parts of a project simultaneously.",
+
+      "## Collaboration with GitHub",
+      "GitHub makes collaboration easier by providing tools for developers to review and contribute to each other's code.",
+      "One important feature is the **Pull Request**. A developer can create a pull request to propose merging changes from one branch into another. Other team members can review the code, leave comments, and suggest improvements before the changes are merged.",
+      "This process encourages teamwork, improves code quality, and helps teams maintain a consistent codebase.",
+
+      "## Conclusion",
+      "Git and GitHub are essential tools in modern software development. Git helps developers track code changes and manage different versions of a project, while GitHub provides a platform for hosting repositories and collaborating with others.",
+      "Understanding these tools is an important step for any developer, whether working on personal projects or contributing to large software development teams."
+    ]
+  }
+]

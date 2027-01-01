@@ -12,6 +12,8 @@ import Footer from "../../(components)/Footer/Footer";
 import projectsData from "../../data/projects.json";
 import "./ProjectDetails.css";
 
+import Image from "next/image";
+
 interface PageProps {
   params: Promise<{ id: string }>;
 }
@@ -42,9 +44,12 @@ export default async function ProjectDetailPage({ params }: PageProps) {
           <article className="project-detail-card">
             <div className="project-detail-media">
               {project.image ? (
-                <img
+                <Image
                   src={project.image}
                   alt={project.title}
+                  fill
+                  sizes="(max-width: 900px) 100vw, 900px"
+                  loading="eager"
                   className="project-detail-image"
                 />
               ) : (

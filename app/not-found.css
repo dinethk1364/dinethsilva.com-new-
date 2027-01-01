@@ -70,19 +70,6 @@
     text-decoration: none;
 }
 
-.not-found-btn-secondary {
-    gap: 8px;
-    padding: 0.7rem 1.3rem;
-    border-radius: 8px;
-    background: var(--bg-main);
-    border: 1px solid var(--border-color);
-    color: var(--text-primary);
-    font-size: 0.92rem;
-    font-weight: 500;
-    text-decoration: none;
-    transition: border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
-}
-
 .not-found-btn-secondary:hover {
     border-color: var(--accent);
     color: var(--accent);

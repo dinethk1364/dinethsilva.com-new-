@@ -6,6 +6,14 @@ import projectsData from "../data/projects.json";
 import "./projectsPage.css";
 import Footer from "../(components)/Footer/Footer";
 
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Projects",
+  description:
+    "Explore my full-stack web development, systems, and tooling projects.",
+};
+
 export default function ProjectsPage() {
   const allProjects = projectsData as ProjectItem[];
 

@@ -7,6 +7,7 @@ import Skills from "./(components)/Skills/Skills";
 import Experience from "./(components)/Experience/Experience";
 import Footer from "./(components)/Footer/Footer";
 import ScrollReveal from "./(components)/ScrollReveal/ScrollReveal";
+import Articles from "./(components)/Articles/Articles";
 
 function page() {
   return (
@@ -20,6 +21,9 @@ function page() {
       </ScrollReveal>
       <ScrollReveal>
         <Projects />
+      </ScrollReveal>
+      <ScrollReveal>
+        <Articles />
       </ScrollReveal>
       <ScrollReveal>
         <Experience />

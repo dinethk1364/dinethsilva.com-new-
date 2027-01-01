@@ -2,6 +2,7 @@
 
 import "./About.css";
 import { FiCode, FiServer, FiCpu, FiCheckCircle } from "react-icons/fi";
+import Image from "next/image";
 
 const FOCUS_AREAS = [
   {
@@ -56,9 +57,14 @@ export default function About() {
         <div className="about-top-grid">
           <div className="flexCenter about-photo-card">
             <div className="about-photo-corner" aria-hidden="true" />
-            <div className="about-photo-placeholder">
-              <span></span>
-            </div>
+            <Image
+              src="/images/profile.webp"
+              alt="Dineth Kaveeshwara"
+              fill
+              sizes="(max-width: 900px) 300px, 280px"
+              className="about-photo-img"
+              style={{ objectFit: "cover", objectPosition: "center 40%" }}
+            />
           </div>
 
           <div className="flexColStart about-bio-col">
