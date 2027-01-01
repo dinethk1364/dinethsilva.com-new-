@@ -5,8 +5,9 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "postbuild": "cp out/_not-found.html out/404.html 2>/dev/null || cp out/_not-found/index.html out/404.html 2>/dev/null || true",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "next lint"
   },
   "dependencies": {
     "@tsparticles/react": "^4.6.0",
