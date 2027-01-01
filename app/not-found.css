@@ -1,0 +1,101 @@
+.not-found-page.paddings {
+    min-height: calc(100vh - 96px);
+    padding-top: 40px;
+    padding-bottom: 80px;
+    display: flex;
+    align-items: center;
+}
+
+.not-found-container {
+    width: 100%;
+}
+
+.not-found-card {
+    width: 100%;
+    max-width: 560px;
+    padding: 44px 32px;
+    border-radius: 16px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 12px 32px var(--box-shadow);
+    gap: 12px;
+    text-align: center;
+}
+
+.not-found-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    background: var(--badge-bg);
+    color: var(--badge-text);
+    margin-bottom: 4px;
+}
+
+.not-found-eyebrow {
+    font-family: var(--font-code);
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: var(--accent);
+}
+
+.not-found-code {
+    margin: 0;
+    font-family: var(--font-code);
+    font-size: clamp(3.5rem, 8vw, 5.2rem);
+    line-height: 1;
+    color: var(--accent);
+}
+
+.not-found-title {
+    margin: 0;
+    font-size: clamp(1.3rem, 2.6vw, 1.7rem);
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.not-found-desc {
+    margin: 0 0 8px;
+    max-width: 420px;
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+.not-found-actions {
+    gap: 12px;
+    margin-top: 6px;
+}
+
+.not-found-btn {
+    text-decoration: none;
+}
+
+.not-found-btn-secondary {
+    gap: 8px;
+    padding: 0.7rem 1.3rem;
+    border-radius: 8px;
+    background: var(--bg-main);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    font-size: 0.92rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.not-found-btn-secondary:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 640px) {
+    .not-found-page.paddings {
+        padding-top: 28px;
+        padding-bottom: 48px;
+    }
+
+    .not-found-card {
+        padding: 32px 20px;
+    }
+}

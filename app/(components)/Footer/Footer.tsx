@@ -4,6 +4,8 @@ import Link from "next/link";
 import "./Footer.css";
 import { useEffect, useState } from "react";
 
+import socials from "../../data/socials.json";
+
 import {
   FiGithub,
   FiLinkedin,
@@ -16,49 +18,43 @@ import {
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 
+const CV_REQUEST_HREF = `mailto:${socials.email}?subject=${encodeURIComponent(
+  "Request for CV",
+)}&body=${encodeURIComponent(
+  "Hi Dineth,\n\nI visited your portfolio and would like to request a copy of your CV.\n",
+)}`;
+
 const SOCIAL_LINKS = [
-  { href: "https://github.com", label: "GitHub", icon: <FiGithub size={16} /> },
+  { href: socials.github, label: "GitHub", icon: <FiGithub size={16} /> },
+  { href: socials.linkedin, label: "LinkedIn", icon: <FiLinkedin size={16} /> },
   {
-    href: "https://linkedin.com",
-    label: "LinkedIn",
-    icon: <FiLinkedin size={16} />,
-  },
-  {
-    href: "mailto:contact@dinethsilva.com",
+    href: `mailto:${socials.email}`,
     label: "Email",
     icon: <FiMail size={16} />,
   },
+  { href: socials.facebook, label: "Facebook", icon: <FiFacebook size={16} /> },
   {
-    href: "https://facebook.com",
-    label: "Facebook",
-    icon: <FiFacebook size={16} />,
-  },
-  {
-    href: "https://instagram.com",
+    href: socials.instagram,
     label: "Instagram",
     icon: <FiInstagram size={16} />,
   },
-  {
-    href: "https://wa.me/94762769699",
-    label: "WhatsApp",
-    icon: <FaWhatsapp size={16} />,
-  },
+  { href: socials.whatsapp, label: "WhatsApp", icon: <FaWhatsapp size={16} /> },
 ];
 
 const NAVIGATE_LINKS = [
-  { label: "About", href: "#about" },
-  { label: "Projects", href: "#projects" },
-  { label: "Articles", href: "#articles" },
-  { label: "Contact", href: "#contact" },
+  { label: "About", href: "/#about" },
+  { label: "Projects", href: "/#projects" },
+  { label: "Articles", href: "/#articles" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 const CONNECT_LINKS = [
-  { label: "Email", href: "mailto:contact@dinethsilva.com" },
-  { label: "GitHub", href: "https://github.com" },
-  { label: "LinkedIn", href: "https://linkedin.com" },
+  { label: "Email", href: `mailto:${socials.email}` },
+  { label: "GitHub", href: socials.github },
+  { label: "LinkedIn", href: socials.linkedin },
 ];
 
-const RESOURCE_LINKS = [{ label: "Resume", href: "/cv.pdf" }];
+const RESOURCE_LINKS = [{ label: "Resume", href: CV_REQUEST_HREF }];
 
 export default function Footer() {
   const [year, setYear] = useState(2026);
@@ -110,7 +106,7 @@ export default function Footer() {
 
             <div className="flexColStart footer-contact-list">
               <a
-                href="mailto:contact@dinethsilva.com"
+                href={`mailto:${socials.email}`}
                 className="flexStart footer-contact-item"
               >
                 <span
@@ -119,11 +115,11 @@ export default function Footer() {
                 >
                   <FiMail size={15} />
                 </span>
-                <span>contact@dinethsilva.com</span>
+                <span>{socials.email}</span>
               </a>
 
               <a
-                href="tel:+94762769699"
+                href={`tel:${socials.phone.replace(/\s+/g, "")}`}
                 className="flexStart footer-contact-item"
               >
                 <span
@@ -132,7 +128,7 @@ export default function Footer() {
                 >
                   <FiPhone size={15} />
                 </span>
-                <span>+94 76 276 9699</span>
+                <span>{socials.phone}</span>
               </a>
 
               <div className="flexStart footer-contact-item">
@@ -146,7 +142,7 @@ export default function Footer() {
               </div>
             </div>
 
-            <a href="/cv.pdf" className="footer-cv-btn magnetic">
+            <a href={CV_REQUEST_HREF} className="footer-cv-btn magnetic">
               Request CV
             </a>
           </div>
@@ -184,8 +180,8 @@ export default function Footer() {
                 <a
                   key={item.label}
                   href={item.href}
-                  target="_blank"
-                  rel="noreferrer"
+                  target={item.href.startsWith("http") ? "_blank" : undefined}
+                  rel={item.href.startsWith("http") ? "noreferrer" : undefined}
                   className="flexStart footer-link"
                 >
                   <span>{item.label}</span>

@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Well, this is awkward.",
+    "desc": "I looked everywhere — even under node_modules. Nothing here."
+  },
+  {
+    "title": "It works on my machine.",
+    "desc": "Unfortunately, this page doesn't exist on yours."
+  },
+  {
+    "title": "Lost in the void.",
+    "desc": "Either you mistyped the URL, or this page ran away with a semicolon."
+  },
+  {
+    "title": "git blame says it wasn't me.",
+    "desc": "This route either never existed or got deleted in a 'quick fix' commit."
+  },
+  {
+    "title": "Looks like a segfault in your URL.",
+    "desc": "This page wandered outside its allocated memory."
+  },
+  {
+    "title": "Nothing to see here.",
+    "desc": "Just an empty terminal, some dots, and a lot of broken dreams."
+  },
+  {
+    "title": "Congratulations, you broke it.",
+    "desc": "Just kidding. This page just doesn't exist yet."
+  }
+]

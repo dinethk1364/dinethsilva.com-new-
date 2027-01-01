@@ -3,6 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import "./Hero.css";
 
+import socials from "../../data/socials.json";
+
 import {
   FiGithub,
   FiLinkedin,
@@ -14,6 +16,9 @@ import {
   FiCheck,
   FiChevronDown,
 } from "react-icons/fi";
+
+import { FaWhatsapp } from "react-icons/fa";
+
 import {
   SiNextdotjs,
   SiReact,
@@ -276,7 +281,7 @@ export default function Hero({ onOpenTerminal }: HeroProps) {
 
           <div className="flexStart hero-socials">
             <a
-              href="https://github.com"
+              href={socials.github}
               target="_blank"
               rel="noreferrer"
               className="social-btn magnetic"
@@ -286,7 +291,7 @@ export default function Hero({ onOpenTerminal }: HeroProps) {
             </a>
 
             <a
-              href="https://linkedin.com"
+              href={socials.linkedin}
               target="_blank"
               rel="noreferrer"
               className="social-btn magnetic"
@@ -296,7 +301,7 @@ export default function Hero({ onOpenTerminal }: HeroProps) {
             </a>
 
             <a
-              href={`mailto:${EMAIL_ADDRESS}`}
+              href={`mailto:${socials.email}`}
               className="social-btn magnetic"
               aria-label="Email"
             >
@@ -304,7 +309,7 @@ export default function Hero({ onOpenTerminal }: HeroProps) {
             </a>
 
             <a
-              href="https://instagram.com"
+              href={socials.instagram}
               target="_blank"
               rel="noreferrer"
               className="social-btn magnetic"
@@ -314,13 +319,13 @@ export default function Hero({ onOpenTerminal }: HeroProps) {
             </a>
 
             <a
-              href="https://wa.me/"
+              href={socials.whatsapp}
               target="_blank"
               rel="noreferrer"
               className="social-btn magnetic"
               aria-label="WhatsApp"
             >
-              <FiMessageCircle size={16} />
+              <FaWhatsapp size={16} />
             </a>
 
             <button

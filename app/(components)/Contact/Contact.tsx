@@ -4,14 +4,14 @@ import { useState } from "react";
 import "./Contact.css";
 import { FiCheck } from "react-icons/fi";
 
-const EMAIL = "contact@dinethsilva.com";
+import socials from "../../data/socials.json";
 
 export default function Contact() {
   const [copied, setCopied] = useState(false);
 
   const handleCopyEmail = async () => {
     try {
-      await navigator.clipboard.writeText(EMAIL);
+      await navigator.clipboard.writeText(socials.email);
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch {
@@ -19,7 +19,7 @@ export default function Contact() {
     }
   };
 
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = (e: React.SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
     const formData = new FormData(e.currentTarget);
     const name = String(formData.get("name") || "").trim();
@@ -28,7 +28,7 @@ export default function Contact() {
 
     const subject = encodeURIComponent(`Portfolio message from ${name}`);
     const body = encodeURIComponent(`${message}\n\n— ${name} (${email})`);
-    window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:${socials.email}?subject=${subject}&body=${body}`;
   };
 
   return (
@@ -101,7 +101,7 @@ export default function Contact() {
               className="contact-link magnetic contact-copy-btn"
               aria-label="Copy email address"
             >
-              <span>{EMAIL}</span>
+              <span>{socials.email}</span>
               <span className={`contact-copy-hint ${copied ? "copied" : ""}`}>
                 {copied ? (
                   <>
@@ -115,7 +115,7 @@ export default function Contact() {
             </button>
 
             <a
-              href="https://github.com/dinethk1364"
+              href={socials.github}
               target="_blank"
               rel="noreferrer"
               className="contact-link magnetic"
@@ -124,12 +124,12 @@ export default function Contact() {
             </a>
 
             <a
-              href="https://www.linkedin.com/in/dineth-kaveeshwara-16a0a11b2"
+              href={socials.linkedin}
               target="_blank"
               rel="noreferrer"
               className="contact-link magnetic"
             >
-              linkedin.com/in/dineth-kaveeshwara-16a0a11b2
+              linkedin.com/in/dineth-kaveeshwara
             </a>
           </div>
         </div>
